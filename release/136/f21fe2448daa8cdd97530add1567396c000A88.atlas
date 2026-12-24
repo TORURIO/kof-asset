@@ -1,0 +1,160 @@
+
+asset/spine/blwXVSZ2Card_role0.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+role/bwl_shanggubazhu_tu_7
+	rotate: false
+	xy: 257, 585
+	size: 181, 180
+	orig: 183, 182
+	offset: 1, 1
+	index: -1
+role/bwl_shanggubazhu_tu_6
+	rotate: true
+	xy: 466, 738
+	size: 120, 75
+	orig: 122, 77
+	offset: 1, 1
+	index: -1
+role/bwl_shanggubazhu_tu_5
+	rotate: true
+	xy: 86, 362
+	size: 129, 117
+	orig: 131, 119
+	offset: 1, 1
+	index: -1
+role/bwl_shanggubazhu_tu_4
+	rotate: false
+	xy: 2, 362
+	size: 83, 137
+	orig: 85, 139
+	offset: 1, 1
+	index: -1
+role/bwl_shanggubazhu_tu_3
+	rotate: false
+	xy: 911, 404
+	size: 103, 125
+	orig: 105, 127
+	offset: 1, 1
+	index: -1
+role/bwl_shanggubazhu_tu_2
+	rotate: true
+	xy: 257, 362
+	size: 222, 197
+	orig: 224, 199
+	offset: 1, 1
+	index: -1
+role/bwl_shanggubazhu_tu_1
+	rotate: false
+	xy: 2, 530
+	size: 254, 272
+	orig: 256, 274
+	offset: 1, 1
+	index: -1
+role/bwl_shanggubazhu_tu_9
+	rotate: false
+	xy: 2, 803
+	size: 222, 214
+	orig: 224, 216
+	offset: 1, 1
+	index: -1
+role/bwl_shanggubazhu_tu_8
+	rotate: true
+	xy: 542, 738
+	size: 115, 83
+	orig: 117, 85
+	offset: 1, 1
+	index: -1
+role/bwl_shanggubazhu_tu_20
+	rotate: false
+	xy: 2, 2
+	size: 608, 359
+	orig: 610, 361
+	offset: 1, 1
+	index: -1
+role/bwl_shanggubazhu_tu_21
+	rotate: false
+	xy: 611, 2
+	size: 349, 268
+	orig: 351, 270
+	offset: 1, 1
+	index: -1
+role/guang
+	rotate: false
+	xy: 466, 859
+	size: 114, 115
+	orig: 114, 115
+	offset: 0, 0
+	index: -1
+role/bwl_shanggubazhu_tu_19
+	rotate: false
+	xy: 466, 500
+	size: 142, 237
+	orig: 144, 239
+	offset: 1, 1
+	index: -1
+role/bwl_shanggubazhu_tu_18
+	rotate: true
+	xy: 466, 362
+	size: 137, 144
+	orig: 139, 146
+	offset: 1, 1
+	index: -1
+role/bwl_shanggubazhu_tu_17
+	rotate: true
+	xy: 911, 300
+	size: 103, 104
+	orig: 105, 106
+	offset: 1, 1
+	index: -1
+role/bwl_shanggubazhu_tu_16
+	rotate: false
+	xy: 961, 70
+	size: 58, 75
+	orig: 60, 77
+	offset: 1, 1
+	index: -1
+role/bwl_shanggubazhu_tu_15
+	rotate: false
+	xy: 961, 146
+	size: 57, 62
+	orig: 59, 64
+	offset: 1, 1
+	index: -1
+role/bwl_shanggubazhu_tu_14
+	rotate: false
+	xy: 961, 236
+	size: 34, 63
+	orig: 36, 65
+	offset: 1, 1
+	index: -1
+role/bwl_shanggubazhu_tu_13
+	rotate: true
+	xy: 961, 209
+	size: 26, 57
+	orig: 28, 59
+	offset: 1, 1
+	index: -1
+role/bwl_shanggubazhu_tu_12
+	rotate: true
+	xy: 961, 2
+	size: 67, 61
+	orig: 69, 63
+	offset: 1, 1
+	index: -1
+role/bwl_shanggubazhu_tu_11
+	rotate: false
+	xy: 611, 271
+	size: 299, 252
+	orig: 301, 254
+	offset: 1, 1
+	index: -1
+role/bwl_shanggubazhu_tu_10
+	rotate: false
+	xy: 225, 803
+	size: 240, 203
+	orig: 242, 205
+	offset: 1, 1
+	index: -1

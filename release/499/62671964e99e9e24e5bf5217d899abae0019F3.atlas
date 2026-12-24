@@ -1,0 +1,360 @@
+
+asset/spine/global_spinehero_effect16.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/global/sczw_ex_00005
+	rotate: false
+	xy: 600, 2
+	size: 188, 172
+	orig: 188, 172
+	offset: 0, 0
+	index: -1
+effect/global/sczw_exmax_baoguang2_00198
+	rotate: true
+	xy: 2, 863
+	size: 154, 141
+	orig: 154, 141
+	offset: 0, 0
+	index: -1
+effect/global/sczw_ex_00008
+	rotate: false
+	xy: 2, 203
+	size: 190, 169
+	orig: 190, 169
+	offset: 0, 0
+	index: -1
+effect/global/sczw_exmax_baoguang2_00197
+	rotate: false
+	xy: 716, 468
+	size: 166, 136
+	orig: 166, 136
+	offset: 0, 0
+	index: -1
+effect/global/sczw_ex_00012
+	rotate: false
+	xy: 180, 494
+	size: 166, 161
+	orig: 166, 161
+	offset: 0, 0
+	index: -1
+effect/global/sczw_ex_00013
+	rotate: true
+	xy: 703, 605
+	size: 154, 162
+	orig: 154, 162
+	offset: 0, 0
+	index: -1
+effect/global/sczw_ex_00014
+	rotate: false
+	xy: 659, 760
+	size: 144, 140
+	orig: 144, 140
+	offset: 0, 0
+	index: -1
+effect/global/sczw_exmax_baoguang1_00015
+	rotate: false
+	xy: 866, 609
+	size: 154, 162
+	orig: 154, 162
+	offset: 0, 0
+	index: -1
+effect/global/sczw_exmax_baoguang1_00014
+	rotate: false
+	xy: 2, 542
+	size: 166, 161
+	orig: 166, 161
+	offset: 0, 0
+	index: -1
+effect/global/sczw_exmax_baoguang2_00199
+	rotate: false
+	xy: 330, 783
+	size: 145, 140
+	orig: 145, 140
+	offset: 0, 0
+	index: -1
+effect/global/sczw_exmax_baoguang2_00206
+	rotate: false
+	xy: 476, 795
+	size: 143, 137
+	orig: 143, 137
+	offset: 0, 0
+	index: -1
+effect/global/sczw_exmax_baoguang2_00201
+	rotate: false
+	xy: 782, 324
+	size: 172, 143
+	orig: 172, 143
+	offset: 0, 0
+	index: -1
+effect/global/sczw_exmax_baoguang2_00200
+	rotate: false
+	xy: 371, 340
+	size: 172, 143
+	orig: 172, 143
+	offset: 0, 0
+	index: -1
+
+asset/spine/global_spinehero_effect15.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/global/sczw_ex_00007
+	rotate: false
+	xy: 847, 177
+	size: 175, 171
+	orig: 175, 171
+	offset: 0, 0
+	index: -1
+effect/global/sczw_exmax_baoguang1_00011
+	rotate: false
+	xy: 796, 835
+	size: 199, 185
+	orig: 199, 185
+	offset: 0, 0
+	index: -1
+effect/global/sczw_exmax_baoguang1_00010
+	rotate: false
+	xy: 596, 835
+	size: 199, 186
+	orig: 199, 186
+	offset: 0, 0
+	index: -1
+effect/global/sczw_exmax_baoguang2_00205
+	rotate: false
+	xy: 695, 217
+	size: 150, 159
+	orig: 150, 159
+	offset: 0, 0
+	index: -1
+effect/global/sczw_exmax_baoguang1_00007
+	rotate: false
+	xy: 236, 299
+	size: 222, 181
+	orig: 222, 181
+	offset: 0, 0
+	index: -1
+effect/global/sczw_exmax_baoguang1_00008
+	rotate: false
+	xy: 670, 521
+	size: 205, 188
+	orig: 205, 188
+	offset: 0, 0
+	index: -1
+
+asset/spine/global_spinehero_effect14.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/global/sczw_exmax_baoguang2_00204
+	rotate: false
+	xy: 859, 677
+	size: 163, 157
+	orig: 163, 157
+	offset: 0, 0
+	index: -1
+
+asset/spine/global_spinehero_effect13.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/global/sczw_ex_00004
+	rotate: true
+	xy: 452, 624
+	size: 203, 166
+	orig: 203, 166
+	offset: 0, 0
+	index: -1
+effect/global/sczw_exmax_baoguang1_00009
+	rotate: true
+	xy: 648, 828
+	size: 194, 186
+	orig: 194, 186
+	offset: 0, 0
+	index: -1
+
+asset/spine/global_spinehero_effect11.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/global/sczw_ex_00006
+	rotate: false
+	xy: 798, 851
+	size: 178, 171
+	orig: 178, 171
+	offset: 0, 0
+	index: -1
+effect/global/sczw_exmax_baoguang1_00016
+	rotate: true
+	xy: 691, 619
+	size: 144, 140
+	orig: 144, 140
+	offset: 0, 0
+	index: -1
+
+asset/spine/global_spinehero_effect4.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/global/sczw_ex_00003
+	rotate: true
+	xy: 511, 734
+	size: 120, 87
+	orig: 120, 87
+	offset: 0, 0
+	index: -1
+
+asset/spine/global_spinehero_effect7.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/global/sczw_exmax_baoguang1_00013
+	rotate: true
+	xy: 902, 878
+	size: 96, 108
+	orig: 96, 108
+	offset: 0, 0
+	index: -1
+effect/global/sczw_exmax_baoguang1_00005
+	rotate: false
+	xy: 890, 291
+	size: 132, 94
+	orig: 132, 94
+	offset: 0, 0
+	index: -1
+
+asset/spine/global_spinehero_effect1.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/global/sczw_exmax_baoguang2_00195
+	rotate: false
+	xy: 676, 950
+	size: 98, 70
+	orig: 98, 70
+	offset: 0, 0
+	index: -1
+effect/global/sczw_exmax_baoguang2_00196
+	rotate: false
+	xy: 676, 950
+	size: 98, 70
+	orig: 98, 70
+	offset: 0, 0
+	index: -1
+effect/global/sczw_ex_00016
+	rotate: true
+	xy: 487, 984
+	size: 30, 29
+	orig: 30, 29
+	offset: 0, 0
+	index: -1
+effect/global/sczw_ex_00015
+	rotate: true
+	xy: 487, 984
+	size: 30, 29
+	orig: 30, 29
+	offset: 0, 0
+	index: -1
+effect/global/sczw_exmax_baoguang1_00017
+	rotate: true
+	xy: 517, 984
+	size: 30, 29
+	orig: 30, 29
+	offset: 0, 0
+	index: -1
+effect/global/sczw_exmax_baoguang1_00018
+	rotate: true
+	xy: 517, 984
+	size: 30, 29
+	orig: 30, 29
+	offset: 0, 0
+	index: -1
+effect/global/sczw_exmax_baoguang2_00207
+	rotate: true
+	xy: 547, 984
+	size: 30, 27
+	orig: 30, 27
+	offset: 0, 0
+	index: -1
+effect/global/sczw_exmax_baoguang2_00208
+	rotate: true
+	xy: 547, 984
+	size: 30, 27
+	orig: 30, 27
+	offset: 0, 0
+	index: -1
+
+asset/spine/global_spinehero_effect0.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/global/sczw_exmax_baoguang1_00006
+	rotate: true
+	xy: 457, 662
+	size: 132, 94
+	orig: 132, 94
+	offset: 0, 0
+	index: -1
+
+asset/spine/global_spinehero_effect9.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/global/sczw_ex_00009
+	rotate: false
+	xy: 327, 970
+	size: 93, 50
+	orig: 93, 50
+	offset: 0, 0
+	index: -1
+effect/global/sczw_exmax_baoguang1_00012
+	rotate: false
+	xy: 421, 970
+	size: 93, 50
+	orig: 93, 50
+	offset: 0, 0
+	index: -1
+effect/global/sczw_exmax_baoguang2_00203
+	rotate: true
+	xy: 327, 457
+	size: 92, 104
+	orig: 92, 104
+	offset: 0, 0
+	index: -1
+effect/global/sczw_exmax_baoguang2_00202
+	rotate: true
+	xy: 277, 457
+	size: 93, 49
+	orig: 93, 49
+	offset: 0, 0
+	index: -1
+
+asset/spine/global_spinehero_effect8.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/global/sczw_ex_00010
+	rotate: true
+	xy: 670, 150
+	size: 96, 108
+	orig: 96, 108
+	offset: 0, 0
+	index: -1
+effect/global/sczw_ex_00011
+	rotate: true
+	xy: 670, 150
+	size: 96, 108
+	orig: 96, 108
+	offset: 0, 0
+	index: -1
